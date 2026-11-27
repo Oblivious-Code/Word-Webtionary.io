@@ -43,7 +43,6 @@ const fallbackOriginLibrary = {
   curious: "From Latin 'curiosus', meaning careful or inquisitive.",
   helpful: "From 'help' plus the suffix '-ful', meaning full of usefulness.",
   careful: "From 'care' with the suffix '-ful', indicating full of care.",
-  femboy: "Modern slang term formed by blending 'feminine' and 'boy'; usage varies by context and community."
 };
 
 const fallbackWordData = {
@@ -144,17 +143,6 @@ const fallbackWordData = {
     suffixMeaning: "result or action",
     origin: fallbackOriginLibrary.figment,
     example: "The story was full of strange figments of the imagination.",
-    partOfSpeech: "noun"
-  },
-  femboy: {
-    word: "femboy",
-    definition: "A modern slang term describing a boy or young man who presents in a feminine or androgynous style; usage varies by community and context.",
-    synonyms: ["androgynous", "feminine-presenting", "softboy"],
-    antonyms: ["masculine", "tomboy", "male-presenting"],
-    suffix: "boy",
-    suffixMeaning: "a person or youth",
-    origin: fallbackOriginLibrary.femboy,
-    example: "The character was described as a femboy because of his soft, feminine style choices.",
     partOfSpeech: "noun"
   }
 };
