@@ -30,6 +30,7 @@ const suffixLibrary = [
   { suffix: "or", description: "person or thing connected with an action" },
   { suffix: "ship", description: "state, condition, or skill of" },
   { suffix: "ary", description: "related to or connected with" }
+  { suffix: "ent", description: "a Latinate morpheme used to form adjectives and nouns" },
 ];
 
 const fallbackOriginLibrary = {
