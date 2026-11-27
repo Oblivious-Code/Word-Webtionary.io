@@ -12,7 +12,6 @@ const quickWords = [
   "teacher",
   "boy",
   "figment",
-  "femboy"
 ];
 
 const suffixLibrary = [
